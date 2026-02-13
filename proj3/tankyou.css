@@ -1,0 +1,24 @@
+h2{
+    text-align: center;
+    color: #638ec0;
+    font-family: "Times New Roman", Times, serif;
+}
+
+h3 {
+    text-align: center;
+    color: rgb(170, 57, 57);
+    font-family: "Times New Roman", Times, serif;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+a{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: rgb(68, 37, 104);
+    color: #a32b2b;
+}

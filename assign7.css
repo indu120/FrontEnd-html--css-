@@ -1,0 +1,94 @@
+*{
+    padding: 0%;
+    margin: 0px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    
+    .navbar{
+        display: flex;
+        background-color: black;
+        justify-content: center;
+        gap: 25px;
+        height: 70px;
+        align-items: center;
+        font-size: 25px;
+        text-transform: capitalize;
+        a{
+            color: aliceblue;
+            text-decoration: none;
+        }
+        .name{
+            color: gold;
+            font-size: 25px;
+            margin-right:520px;
+        }
+    }
+    .main{
+        background-color: black;
+        display: flex;
+        justify-content: center;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        border: solid gold 1px;
+        border-radius: 20px;
+        height: 95vh;
+        align-items: center;
+        gap: 25px;
+        .left{
+            display: flex;
+            width: 40%;
+            flex-direction: column;
+            gap: 10px;
+            gap: 20px;
+        }
+        h3{
+            font-size: 30px;
+            text-transform: capitalize;
+            color: beige;
+            gap:10px;
+        }
+        h1{
+            font-size: 30px;
+            text-transform: capitalize;
+            color: beige;
+        }
+        span{
+            color: gold;
+
+        }
+        h2{
+            font-size: 20px;
+            text-transform: capitalize;
+            color: antiquewhite;
+        }
+        p{
+            font-size: 15px;
+            color: antiquewhite;
+            width: 350px;
+            text-align: justify;
+
+        }
+        .btn{
+            button{
+                color: #d6d31a;
+                font-size: 25px;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+               background-color: black;
+                
+            }
+        }
+    
+    
+    .image{
+        gap: 30px;
+        img{
+            display: flex;
+            width: 300px;
+            flex-direction: row;
+        }
+    }
+    }
+    
+}

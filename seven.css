@@ -1,0 +1,22 @@
+/* *{
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    border: double red;
+    background-color: aqua;
+    /* height: 100px; */
+    /* align-items: center;
+    height: 55vh;
+    li{
+    text-align: center;
+    background-color: black;
+    color: white;
+    font-size: 25px;
+}
+} */ 
+ 

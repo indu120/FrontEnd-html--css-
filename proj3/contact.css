@@ -1,0 +1,42 @@
+form {
+    align-items: center;
+    flex-direction: column;
+    border-radius: 5px;
+    padding: 30px;
+    max-width: 500px;
+    background-color: #eeede7;
+    color: rgb(126, 158, 185);
+    box-shadow: #744545 0px 4px 8px;
+    display: block;
+}
+
+.nav-link {
+    margin-top: 10px;
+    text-decoration: none;
+    color: rgb(68, 37, 104);
+    font-family: "Times New Roman", Times, serif;
+}
+intput, textarea {
+    padding: 5px;
+    border: 1px solid #744545;
+    border-radius: 5px;
+    width: 300px;
+    font-family: "Times New Roman", Times, serif;
+}
+ h3 {
+    text-align: center;
+    color: rgb(114, 53, 53);
+    font-size: larger;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+ }
+   button a{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: rgb(68, 37, 104);
+    color: #ac9d9d;
+    border: none;
+    border-radius: 15px;
+    font-family: "Times New Roman", Times, serif;
+ }
+

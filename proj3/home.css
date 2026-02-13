@@ -1,0 +1,95 @@
+/* h2{
+    text-align: center;
+    color: #9b6262;
+    font-family: "Times New Roman", Times, serif;
+}
+
+h4 {
+    text-align: left;
+    color: rgb(152, 180, 114);
+    font-family: "Times", serif;
+}
+
+p {
+    text-align: justify;
+    color: rgb(74, 138, 98);
+    font-family: "Times New Roman", Times, serif;
+}
+button a{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: rgb(68, 37, 104);
+    color: #ccc5c5;
+    font-family: "Times New Roman", Times, serif;
+    text-decoration: none;
+} */
+ #head1{
+    color: rgb(126, 192, 117);
+    background-color: lightgray;
+    text-align: center;
+}
+#head2{
+    color: rgb(224, 228, 219);
+    background-color: rgb(143, 177, 142);
+    text-align: center;
+}
+#div2{
+    background-color: rgb(143, 168, 158);
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    font-size: 25px;
+}
+button a{
+    display: block;
+    margin: 20px auto;
+    padding: 10px 20px;
+    background-color: rgb(18, 141, 114);
+    color: #ccc5c5;
+    font-family: "Times New Roman", Times, serif;
+    text-decoration: none;
+}
+
+#div1{
+    background-color: rgb(143, 168, 158);
+    padding: 20px;
+    margin: 20px;
+    text-align: justify;
+    font-size: 20px;
+    /* max-width: 600px; */
+}
+#divmain{
+    background-color: rgb(87, 114, 102);
+}
+#div3{
+    background-color: rgb(143, 168, 158);
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+#aa
+{
+    background-color: rgb(40, 107, 104);
+    color: #ccc5c5;
+    font-family: "Times New Roman", Times, serif;
+    justify-content: center;
+    align-items: center;
+}
+#bb
+{
+    background-color: rgb(40, 107, 104);
+    color: #ccc5c5;
+    font-family: "Times New Roman", Times, serif;
+}
+#insta{
+    color: rgb(199, 62, 165);
+}
+#face{
+    color: rgb(64, 56, 175);
+}
+#youtube{
+    color: rgb(226, 6, 6);
+}

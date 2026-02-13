@@ -1,0 +1,101 @@
+.navbar{
+    text-align: center;
+}
+.navbar a{
+font-size: 20px; 
+text-transform: capitalize; 
+text-decoration: none; 
+color: rgb(14, 12, 12); 
+margin-right: 50px;
+text-align: center;
+}
+
+.navbar link{
+    /* text-align: center; */
+    margin-left: 10px;
+}
+
+.cont1{
+    text-align: center; 
+    margin-top: 20px;
+}
+ #logo{
+    height: 25px;
+    background-color: black; 
+    display: inline-block; 
+    margin-right: 10px; 
+}
+.cont1 h1{
+display: inline-block; 
+font-size: 30px; 
+text-transform: capitalize; 
+color: rgb(26, 45, 107);
+}
+
+.cont2{
+    text-align: center;
+}
+.cont2 a{ 
+    font-size: 20px; 
+    text-transform: capitalize; 
+    text-decoration: none; 
+    color: rgb(14, 12, 12); 
+    margin-right: 50px; 
+}
+.cont3 {
+    border: 1px solid black; 
+    width: 250px; 
+    margin: auto; 
+    margin-top: 10px; 
+    padding: 10px;
+}
+.cont3 img{
+height: 200px; 
+width: 200px; 
+border: double rgb(30, 94, 119);
+border-radius: 10px;
+margin: auto; 
+display: block;
+}
+.cont3 p{
+    width: 200px; 
+    text-align: justify; 
+    margin: auto;
+}
+.cont3 h2{
+font-size: 30px; 
+text-transform: capitalize; 
+color: rgb(26, 45, 107); 
+text-align: center; }
+
+.foot { 
+    background-color: midnightblue;
+    color: white;
+    font-family: cursive;
+    text-align: center; 
+    margin-top: 20px; 
+} 
+.foot img{
+    height: 25px;
+    display: inline-block; 
+    margin-right: 10px; 
+}
+.foot h2{
+display: inline-block; 
+font-size: 30px; 
+text-transform: capitalize; 
+color: rgb(26, 45, 107);
+}
+.foot h2{
+    display: inline-block; 
+    font-size: 30px; 
+    text-transform: capitalize; 
+    color: rgb(186, 190, 201);
+
+}
+/* .foot a {
+#face { color: blue; }
+#what { color: green; }
+#link { color: rgb(0, 2, 128); }
+} */
+ 

@@ -1,0 +1,21 @@
+ #container
+{
+    .vegee{
+    color: rgb(90, 143, 55);
+}
+
+.fruits{
+    color: rgb(111, 148, 63);
+}
+}
+
+h3{
+    color: red;
+    font-style: italic;
+    font-size: 30px;
+    text-decoration: underline green
+}
+
+ol{
+    list-style:circle;
+} 

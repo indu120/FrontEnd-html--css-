@@ -1,0 +1,33 @@
+h3{
+    color: lightcoral;
+    text-align: center;
+    text-decoration: underline green;
+    font-size: 30px;
+}
+p{
+    color: rgb(172, 58, 58);
+    text-align: justify;
+    font-size: 20px;
+    font-weight: bold;
+}
+h4{
+    color: lightcoral;
+    text-align: justify;
+    font-size: 30px;
+    text-decoration: line-through black;
+    text-transform: uppercase;
+}
+
+a{
+    text-decoration: none;
+    text-align: center;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+h3{ 
+    font-size: 50px;
+    color:  red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: normal;
+    font-style: italic;
+}
